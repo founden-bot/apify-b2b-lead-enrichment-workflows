@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "peoplesearch_remote": {
+      "type": "streamable-http",
+      "url": "https://peoplesearch.im/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PEOPLESEARCH_API_KEY}"
+      }
+    },
+    "peoplesearch_stdio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "peoplesearch-mcp"
+      ],
+      "env": {
+        "PEOPLESEARCH_API_KEY": "${PEOPLESEARCH_API_KEY}"
+      }
+    }
+  }
+}
